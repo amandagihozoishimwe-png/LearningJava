@@ -16,3 +16,13 @@ public class UserInput{
     System.out.println("Hello "+name+" your age is "+age);
   }
 }
+/*Scanner scanner= new Scanner(System.in);
+System.out.print("Enter your age: ");
+if(!scanner.hasNextInt()){
+System.out.println("Invalid input.Enter a number :");
+scanner.next();
+}
+int age=scanner.nextInt();
+System.out.println("You're "+age" years old");
+
+*/
