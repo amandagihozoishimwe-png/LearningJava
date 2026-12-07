@@ -9,5 +9,7 @@ public static void main(String []args){
   //Creating a new Pattern object with Pattern.compile as <factory method because Pattern's constructor is private and this is more descriptive>
   Pattern pattern=Pattern.compile("/*d{3}-d{4}");/*The pattern you chose*/ 
   Matcher matcher=pattern.matcher("Call 555-1234");//The matching input to evaluate from-to scan an input or create a matcher
+  if(matcher.find()){
+    System.out.println("Found: "+matcher.group());
 }
 }
